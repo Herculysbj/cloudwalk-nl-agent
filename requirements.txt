@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+sqlalchemy
+plotly
+python-dateutil
+apscheduler
+openai # or any other LLM you wish (Claude, Grok, DeepSeek, Llama/Ollama, etc.)
